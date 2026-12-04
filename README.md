@@ -1,97 +1,82 @@
-<h1 align="center">Olá, eu sou o João 👋</h1>
+<!-- ===================== BANNER ===================== -->
+<div align="center">
+  <img src="./assets/banner.svg" alt="Bem-vindo ao meu GitHub" width="100%" />
+</div>
+
+<!-- ===================== LINKS ===================== -->
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge)](https://www.linkedin.com/in/joao-pedro-pavanelo-710a9834a)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopedropavanelo@gmail.com)
+
+</div>
+
+<br>
+
+<!-- ===================== SOBRE MIM ===================== -->
+<h2 align="center">Sobre mim</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;Node.js+%7C+Express+%7C+React;Sistemas+reais%2C+em+produ%C3%A7%C3%A3o" alt="Typing SVG" />
+  Olá! Eu sou o <b>João Pedro Pavanelo</b>, estudante de <b>Sistemas de Informação</b> e desenvolvedor
+  Full Stack com foco em back-end. Gosto de construir APIs bem estruturadas, entender como as coisas
+  funcionam por baixo dos panos e transformar problemas reais em software.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/joao-pedro-pavanelo-710a9834a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:joaopedropavanelo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=JoaoPedroPavanelo11&label=Visualiza%C3%A7%C3%B5es&color=58A6FF&style=for-the-badge" alt="Profile views">
+  ▹ Cursando Sistemas de Informação na <b>Faculdade FGP</b> (2026 – 2030)<br>
+  ▹ Construindo APIs com <b>Node.js + TypeScript</b> e <b>PHP + Laravel</b><br>
+  ▹ Desenvolvo sistemas sob medida para negócios locais (freelance)<br>
+  ▹ Pederneiras, SP — Brasil
 </p>
 
 <br>
 
-## 🧭 Sobre mim
+<!-- ===================== STACK ===================== -->
+<h2 align="center">Stack</h2>
 
-Sou estudante de Sistemas de Informação e desenvolvedor **full stack**, com base sólida em back-end e capacidade de tocar um produto de ponta a ponta: modelagem de dados, API, autenticação, integração de pagamento e a interface que o usuário final realmente usa.
+<div align="center">
 
-Já **desenvolvi e vendi dois sistemas comerciais em produção**:
+**Back-end**
 
-- 💈 uma **plataforma de agendamento** para uma barbearia real, com painel admin, controle de faturamento e notificações em tempo real;
-- 🎟️ um **sistema de gestão de eventos** full stack (API + React), com inscrição pública, pagamento via Pix e emissão automática de certificados.
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=white)
 
-Isso me colocou frente a frente com prazo, requisito de cliente real e software que precisa funcionar todo santo dia — não só em ambiente de estudo.
+**Front-end**
 
-**🚀 Aberto a oportunidades de estágio e posições júnior em desenvolvimento full stack / back-end.**
+![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<br>
+**Banco de dados & DevOps**
 
-## 🛠️ Tech Stack
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,nodejs,express,nestjs,spring,react,html,css,bootstrap,postgres,mongodb,sqlite,docker,git,github,postman,jest&perline=10" alt="Skills" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white">
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white">
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white">
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white">
-  <img src="https://img.shields.io/badge/Mercado%20Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white">
-</p>
+</div>
 
 <br>
 
-## 🚀 Projetos em destaque
+<!-- ===================== ESTATÍSTICAS ===================== -->
+<h2 align="center">Estatísticas</h2>
 
-<p align="center">
-  <a href="https://github.com/JoaoPedroPavanelo11/api-agendamento-barbearia-1">
-    <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=JoaoPedroPavanelo11&repo=api-agendamento-barbearia-1&theme=radical&hide_border=true" />
-  </a>
-  <a href="https://github.com/JoaoPedroPavanelo11/event-flow">
-    <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=JoaoPedroPavanelo11&repo=event-flow&theme=radical&hide_border=true" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/JoaoPedroPavanelo11/SubManeger">
-    <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=JoaoPedroPavanelo11&repo=SubManeger&theme=radical&hide_border=true" />
-  </a>
-  <a href="https://github.com/JoaoPedroPavanelo11/TASK-MANAGER">
-    <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=JoaoPedroPavanelo11&repo=TASK-MANAGER&theme=radical&hide_border=true" />
-  </a>
-</p>
-
-| Projeto | O que tem de interessante |
-|---|---|
-| 💈 **[Agendamento para Barbearia](https://github.com/JoaoPedroPavanelo11/api-agendamento-barbearia-1)** | Vendido para cliente real. Painel admin, split automático de faturamento (dono/barbeiro) e notificações em tempo real com Socket.IO. |
-| 🎟️ **[Event Flow](https://github.com/JoaoPedroPavanelo11/event-flow)** | Full stack (Node + React). Pagamento via Pix com webhook, controle de vagas atômico (sem race condition) e certificado em PDF automático. |
-| 📋 **[SubManeger](https://github.com/JoaoPedroPavanelo11/SubManeger)** | API de assinaturas e clientes com autenticação JWT, senha com bcrypt e modelagem relacional via Sequelize/PostgreSQL. |
-| ✅ **[Task Manager API](https://github.com/JoaoPedroPavanelo11/TASK-MANAGER)** | API REST de tarefas por usuário, autenticação JWT e primeira implementação de testes automatizados com Jest. |
-
-> Os demais repositórios do meu perfil são privados (estudos, testes e projetos em andamento).
+<div align="center">
+  <img width="49%" alt="GitHub Stats"
+       src="https://github-readme-stats.vercel.app/api?username=JoaoPedroPavanelo11&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff&border_color=30363d&locale=pt-br" />
+  <img width="49%" alt="GitHub Streak"
+       src="https://streak-stats.demolab.com?user=JoaoPedroPavanelo11&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" />
+</div>
 
 <br>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=JoaoPedroPavanelo11&show_icons=true&count_private=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
+<div align="center">
+  <img width="100%" alt="Gráfico de contribuições"
+       src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPedroPavanelo11&custom_title=Contribui%C3%A7%C3%B5es%20de%20Jo%C3%A3o%20Pedro&bg_color=0d1117&color=ffffff&title_color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=false" />
+</div>
 
 <br>
 
-## 📬 Contato
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/joao-pedro-pavanelo-710a9834a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:joaopedropavanelo@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+<p align="center"><sub>Obrigado pela visita ▹</sub></p>
