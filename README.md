@@ -65,7 +65,7 @@
 
 <div align="center">
   <img width="49%" alt="GitHub Stats"
-       src="https://github-readme-stats.vercel.app/api?username=JoaoPedroPavanelo11&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff&border_color=30363d&locale=pt-br" />
+       src="./assets/stats.svg" />
   <img width="49%" alt="GitHub Streak"
        src="https://streak-stats.demolab.com?user=JoaoPedroPavanelo11&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" />
 </div>
@@ -74,7 +74,7 @@
 
 <div align="center">
   <img width="100%" alt="Gráfico de contribuições"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPedroPavanelo11&custom_title=Contribui%C3%A7%C3%B5es%20de%20Jo%C3%A3o%20Pedro&bg_color=0d1117&color=ffffff&title_color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=false" />
+       src="./assets/activity.svg" />
 </div>
 
 <br>
